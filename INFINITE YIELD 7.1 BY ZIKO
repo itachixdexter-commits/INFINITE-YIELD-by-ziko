@@ -1,0 +1,2 @@
+--by ziko
+loadstring(game:HttpGet("https://pastefy.app/5NiSSmhb/raw"))()
